@@ -8,3 +8,4 @@
 8. [HTTP API 设计指南](https://github.com/ZhangBohan/http-api-design-ZH_CN)
 9. [StackOverFlow 上 Python 相关的问题](https://github.com/wklken/stackoverflow-py-top-qa)
 10. [ADB 用法大全](https://github.com/mzlogin/awesome-adb)
+11. [Advanced RxJava](https://github.com/Piasy/AdvancedRxJava)

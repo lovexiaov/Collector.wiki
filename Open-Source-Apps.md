@@ -4,6 +4,7 @@
 2. [Open Launcher](https://github.com/OpenLauncherTeam/openlauncher)
 3. [FlickLauncher](https://github.com/michelelacorte/FlickLauncher)
 4. [TUI Launcher](https://github.com/Andre1299/TUI-ConsoleLauncher)
+5. [AOSP Launcher3](https://github.com/fookwood/Launcher3)
 
 ### 输入法
 1. [Android 五笔输入法](https://github.com/crvv/android_wubi_input)
