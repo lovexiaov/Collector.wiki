@@ -9,3 +9,5 @@
 ### 游戏
 1.[Android 方块游戏](https://github.com/TobiasBielefeld/Simple-Brick-Games)
 
+### 其他
+1.[FastHub--Github 客户端](https://github.com/k0shk0sh/FastHub)
