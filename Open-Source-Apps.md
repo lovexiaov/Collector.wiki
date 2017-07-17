@@ -1,5 +1,5 @@
 # Android
-## Launcher
+### Launcher
 1. [Lawnchair](https://github.com/Deletescape-Media/Lawnchair)
 2. [Open Launcher](https://github.com/OpenLauncherTeam/openlauncher)
 3. [FlickLauncher](https://github.com/michelelacorte/FlickLauncher)
@@ -22,3 +22,5 @@
 ### 其他
 1. [FastHub--Github 客户端](https://github.com/k0shk0sh/FastHub)
 2. [connectbot--SSH 客户端](https://github.com/connectbot/connectbot)
+3. [LeafPic--图片浏览器](https://github.com/HoraApps/LeafPic)
+4. [uhabits--习惯跟踪](https://github.com/iSoron/uhabits)
